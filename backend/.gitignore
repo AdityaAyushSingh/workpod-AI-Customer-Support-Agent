@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+
+# SQLite database files (auto-created + seeded on first run)
+data/
+*.db
+*.db-wal
+*.db-shm
